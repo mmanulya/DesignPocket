@@ -1,0 +1,53 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Проверка владельца данных
+    function own(uid) {
+      return request.auth != null && request.auth.uid == uid;
+    }
+
+    // Правила доступа к проектам
+    match /users/{uid}/projects/{id} {
+      allow read: if own(uid);
+
+      allow create, update: if own(uid)
+        && request.resource.data.keys().hasOnly([
+          'name',
+          'modified',
+          'deleted'
+        ])
+        && request.resource.data.name is string
+        && request.resource.data.modified is int
+        && request.resource.data.deleted is bool;
+
+      allow delete: if false;
+    }
+
+    // Правила доступа к палитрам
+    match /users/{uid}/palettes/{id} {
+      allow read: if own(uid);
+
+      allow create, update: if own(uid)
+        && request.resource.data.keys().hasOnly([
+          'name',
+          'projectId',
+          'favorite',
+          'created',
+          'modified',
+          'deleted',
+          'colors'
+        ])
+        && request.resource.data.name is string
+        && request.resource.data.favorite is bool
+        && request.resource.data.created is int
+        && request.resource.data.modified is int
+        && request.resource.data.deleted is bool
+        && request.resource.data.colors is list
+        && request.resource.data.colors.size() <= 12;
+
+      allow delete: if false;
+    }
+  }
+}

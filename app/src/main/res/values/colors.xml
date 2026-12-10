@@ -1,0 +1,28 @@
+<resources>
+
+    <!-- Основные цвета интерфейса -->
+    <color name="primary">#4A1F63</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="accent">#B692D4</color>
+    <color name="soft">#E9D9F7</color>
+    <color name="peach">#FFC7B2</color>
+    <color name="peach_soft">#F9E4DB</color>
+
+    <!-- Цвета фона и границ -->
+    <color name="background">#FFF9F2</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="outline">#E0D7E5</color>
+
+    <!-- Цвета текста -->
+    <color name="ink">#302637</color>
+    <color name="muted">#655A6B</color>
+
+    <!-- Цвета состояний -->
+    <color name="success">#21663D</color>
+    <color name="success_soft">#E2F2E9</color>
+    <color name="danger">#A42C45</color>
+    <color name="danger_soft">#FBE5E8</color>
+    <color name="caution">#815013</color>
+    <color name="caution_soft">#FFF0D5</color>
+
+</resources>

@@ -1,0 +1,161 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:gravity="center_horizontal">
+
+        <!-- Верхняя панель -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <ImageButton
+                android:id="@+id/backArrow"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/ic_back"
+                android:background="@drawable/bg_card"
+                android:padding="12dp"
+                android:scaleType="centerInside"
+                android:layout_marginEnd="10dp"
+                android:contentDescription="@string/back"
+                app:tint="@color/primary" />
+
+            <TextView
+                style="@style/PocketTitle"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="@string/about" />
+
+        </LinearLayout>
+
+        <!-- Информация о приложении -->
+        <ImageView
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:layout_marginTop="24dp"
+            android:src="@drawable/logo"
+            android:contentDescription="@string/app_name" />
+
+        <TextView
+            style="@style/PocketTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_marginTop="10dp"
+            android:text="@string/app_name" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_marginTop="12dp"
+            android:text="@string/author_version"
+            android:textSize="13sp"
+            android:textColor="@color/muted" />
+
+        <!-- Информация о разработчике -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:gravity="center_horizontal"
+            android:layout_marginTop="22dp">
+
+            <ImageView
+                android:layout_width="65dp"
+                android:layout_height="65dp"
+                android:background="@drawable/bg_circle_soft"
+                android:importantForAccessibility="no"
+                android:padding="16dp"
+                android:src="@drawable/ic_user"
+                app:tint="@color/primary" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="@string/author_role"
+                android:textColor="@color/muted"
+                android:textSize="13sp"
+                android:layout_marginTop="12dp" />
+
+            <TextView
+                style="@style/PocketTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:textSize="23sp"
+                android:text="@string/author_name"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:textColor="@color/muted"
+                android:textSize="14sp"
+                android:text="@string/author_group"
+                android:layout_marginTop="10dp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/outline"
+                android:layout_marginTop="14dp"
+                android:layout_marginBottom="14dp" />
+
+            <TextView
+                style="@style/PocketBody"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/author_text"
+                android:lineSpacingExtra="3dp" />
+
+            <TextView
+                style="@style/PocketBody"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/author_course"
+                android:layout_marginTop="16dp"
+                android:lineSpacingExtra="3dp" />
+
+            <TextView
+                style="@style/PocketBody"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/author_mentor"
+                android:layout_marginTop="16dp"
+                android:lineSpacingExtra="3dp" />
+
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/backButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="12dp"
+            android:text="@string/back"
+            android:textColor="@color/primary"
+            app:backgroundTint="@color/soft"
+            app:cornerRadius="12dp"
+            app:icon="@drawable/ic_back"
+            app:iconTint="@color/primary"
+            app:iconGravity="textStart" />
+
+    </LinearLayout>
+
+</ScrollView>
